@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>API Test Snippets</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header style="display:flex;align-items:center;gap:8px;">
+    <img src="../icons/icon48.png" alt="logo" width="28" height="28"/>
+    <h3 style="margin:0;font-size:14px;">API Test Snippets</h3>
+  </header>
+
+  <section id="main" style="margin-top:8px;">
+    <div id="requests" aria-live="polite"></div>
+
+    <div style="margin-top:8px;">
+      <label style="font-weight:600;font-size:12px;">Generated Snippet</label>
+      <div style="display:flex;gap:6px;margin-top:6px;">
+        <button id="copySnippetBtn">Copy</button>
+        <select id="snippetLang">
+          <option value="fetch">fetch</option>
+          <option value="axios">axios</option>
+          <option value="python">requests</option>
+        </select>
+      </div>
+      <pre id="snippet" style="margin-top:8px;max-height:200px;overflow:auto;white-space:pre-wrap;"></pre>
+    </div>
+  </section>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
